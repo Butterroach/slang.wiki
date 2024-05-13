@@ -69,3 +69,5 @@ Slang actually silently converts arguments to what the functions say they're sup
 If you want to give a string argument to a Slang function, you just type it in no quotes. But if it has spaces inside it, that's when you need quotes. You can use double quotes or single quotes.
 
 You can also escape quote characters in strings with a backslash. You escape backslashes with a backslash. Standard stuff.
+
+(You actually reached the end of the wiki, btw)
