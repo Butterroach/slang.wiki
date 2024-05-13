@@ -1,0 +1,3 @@
+Motherfucking Python???? Because Slang is still very W.I.P you have 2 functions for executing Python code: `exec_py` and `eval_py`. Those use `exec` and `eval` (respectively) on your input. Use `exec_py` if you wanna execute Python code that you don't need the output for. Use `eval_py` if you wanna execute a single Python expression that you can get the output for.
+
+This does enable a workaround for defining functions in your Slang script but I promise I'll add defining functionsssssss
