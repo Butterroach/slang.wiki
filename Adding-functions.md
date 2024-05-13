@@ -19,5 +19,3 @@ def print_x_10_times(x: str):
 ```
 
 Yeah, it's pretty simple.
-
-(You actually reached the end of the wiki, btw)
