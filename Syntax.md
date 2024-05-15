@@ -71,3 +71,5 @@ If you want to give a string argument to a Slang function, you just type it in n
 You can also escape quote characters in strings with a backslash. You escape backslashes with a backslash. Standard stuff.
 
 (You actually reached the end of the wiki, btw)
+
+Also make sure to run `py main.py help` for a list of functions and their descriptions. Provide an extra argument to see the description for the specific function.
