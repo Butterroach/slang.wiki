@@ -58,6 +58,16 @@ print $hp
 
 It's like PHP. (i think that's how you access vars in php idk im horrible at writing this)
 
+# Comments
+
+It's a line starting with `# ` (yes, you need a space after it).
+
+<details>
+    <summary>Wanna know something ridiculous?</summary>
+    Comments are functions! Why the fuck did I do that!
+</details>
+
+
 # Anything else
 
 Slang uses functions for everything. Did you know that defining variables is a fucking function???
